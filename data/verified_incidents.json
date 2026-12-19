@@ -1,0 +1,252 @@
+[
+  {
+    "event_id": "evt-001",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-002",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-003",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-004",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-005",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-006",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-007",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-008",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-009",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-010",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-011",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-012",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-013",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-014",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-015",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-016",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-017",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-018",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-019",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-020",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-021",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-022",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-023",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-024",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-025",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-026",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-027",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-028",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-029",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-030",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-031",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-032",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-033",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-034",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-035",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-036",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-037",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-038",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-039",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-040",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-041",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-042",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-043",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-044",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-045",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-046",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-047",
+    "verified_outcome": "attack",
+    "verification_note": "Synthetic benchmark label: this event has multiple profile deviations."
+  },
+  {
+    "event_id": "evt-048",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-049",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  },
+  {
+    "event_id": "evt-050",
+    "verified_outcome": "legitimate",
+    "verification_note": "Synthetic benchmark label: this event matches the employee's established profile."
+  }
+]
